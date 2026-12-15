@@ -1,0 +1,204 @@
+
+/* =================================
+   OHMYCAFE WEBSITE
+   Black and Blue Theme
+================================= */
+
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080d18;
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background-color: #101a2c;
+    padding: 20px 0;
+    border-bottom: 2px solid #168cff;
+}
+
+header h1 {
+    color: #168cff;
+    font-size: 30px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #168cff;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 40px 0;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #168cff;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background-color: #168cff;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #075bb5;
+}
+
+/* PRODUCT CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #14233b;
+    padding: 20px;
+    border: 1px solid #345071;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #168cff;
+    margin: 12px 0;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #345071;
+    text-align: left;
+}
+
+th {
+    background-color: #168cff;
+}
+
+/* GALLERY */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+figure {
+    background-color: #14233b;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+figcaption {
+    text-align: center;
+    padding: 10px;
+}
+
+/* CONTACT FORM */
+form {
+    background-color: #14233b;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #345071;
+    border-radius: 5px;
+    background-color: #080d18;
+    color: white;
+}
+
+button {
+    background-color: #168cff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #075bb5;
+}
+
+/* FOOTER */
+footer {
+    background-color: #101a2c;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #168cff;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 700px) {
+    nav ul {
+        gap: 12px;
+    }
+
+    .card-container,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
